@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asset Monitoring</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Asset Monitoring</h1>
+
+        <!-- Form untuk menambah/mengupdate asset -->
+        <form id="assetForm">
+            <input type="hidden" id="assetId">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+            <label for="description">Description:</label>
+            <textarea id="description" required></textarea>
+            <label for="location">Location:</label>
+            <input type="text" id="location" required>
+            <label for="status">Status:</label>
+            <select id="status" required>
+                <option value="active">Active</option>
+                <option value="inactive">Inactive</option>
+                <option value="maintenance">Maintenance</option>
+            </select>
+            <button type="submit">Save</button>
+        </form>
+
+        <!-- Tabel untuk menampilkan daftar asset -->
+        <table id="assetTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Description</th>
+                    <th>Location</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Data asset akan diisi oleh JavaScript -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="../static/js/script.js"></script>
+</body>
+</html>
